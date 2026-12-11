@@ -6,7 +6,7 @@ while True:
     print(" ")
     print("¿Qué cálculo deseas efectuar?")
     print("1. multiplicar")
-    print("2. suma")
+    print("2. radicación")
     print("3. división")
     print("4. salir")
     print("--------------------------------------------")
